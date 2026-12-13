@@ -1966,7 +1966,7 @@ async function processPDFFileForCell(file, cellIndex) {
     }
     
     const arrayBuffer = await file.arrayBuffer();
-    const pdf = await pdfjsLib.getDocument(arrayBuffer).promise;
+    const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
     
     if (pdf.numPages === 1) {
         // Imported PDF pages intentionally enter the shared raster image pipeline.

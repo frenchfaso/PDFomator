@@ -1,9 +1,10 @@
 {
   "name": "pdfomator",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "private": true,
   "type": "module",
   "scripts": {
+    "audit:vendor": "node scripts/audit-vendor.mjs",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
