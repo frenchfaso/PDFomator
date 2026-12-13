@@ -1,0 +1,25 @@
+{
+  "packages": {
+    "pdfjs-dist": "6.5.438",
+    "i18next": "26.7.2",
+    "jspdf": "4.2.1",
+    "@picocss/pico": "2.1.1",
+    "@paddleocr/paddleocr-js": "0.4.2",
+    "onnxruntime-web": "1.24.3"
+  },
+  "sha256": {
+    "jspdf.umd.min.js": "e6551fcdc32f09d6853b2c5126d18d01d9447e0da618a41a11ebeee0f6c20d54",
+    "pdf.mjs": "cbabeebf4df66f3fe736f2fa2792d332e019a878b0aa88d5e2be17d439079de4",
+    "pdf.worker.mjs": "43710009ea26bfbcb615524946e46e3aaf8ad927514f5e465e8ff6d18044ffe9",
+    "pico.red.min.css": "81df49e4bd77c707cb8634a991dd832387097f97afb183a3f7152b5b8b4026dc",
+    "i18next/i18next.min.js": "99d84548118f4668944abeae38b91117f4b203b5f464d74854fdaf6e2bcdbb58",
+    "paddleocr/ort-wasm-simd-threaded.asyncify.mjs": "7236653b8565da4046e459cd0e274123419a1d9f1f8f18fd36c28058346ca655",
+    "paddleocr/ort-wasm-simd-threaded.jsep.mjs": "3ee381d20a80f51a788a1c4a5872f6f1d047538dd4342f4af00062de5f9ea4c6",
+    "paddleocr/paddleocr-browser.mjs": "771bccdeda42eeaca6b3cbf2c02496d7a2a822e40f13b76cdfd3ba68eee6b863",
+    "paddleocr/ort-wasm-simd-threaded.asyncify.wasm": "7e83cd6cee77e478bc96a7e91b198144fb5e4126287daf1f9b54bb195ebcd55a",
+    "paddleocr/ort-wasm-simd-threaded.jsep.wasm": "78feeeb3d08f6bcee94d938ed322f69073bb8076b5f9d34697a574ffba8deb48",
+    "paddleocr/assets/worker-entry-C9UNuyOJ.js": "477db3f009c118823a5f9ebe15f1e96c1c464165715ba28a9884290f61addf52",
+    "paddleocr/models/PP-OCRv6_small_det_onnx_infer.tar": "d218f6fbf0f1c23d2161bd6ac7f5eaa6104fa89955c09290497e31008e2618e4",
+    "paddleocr/models/PP-OCRv6_small_rec_onnx_infer.tar": "d267ab077a44a0eedb1ea8f8c542d263f211de8e9d7a029bf9fcfff7e5a88fb1"
+  }
+}
