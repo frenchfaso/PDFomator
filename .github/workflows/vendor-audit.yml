@@ -2,8 +2,12 @@ name: Audit vendored dependencies
 
 on:
   pull_request:
-  push:
-    branches: [main]
+    paths:
+      - 'public/vendor/**'
+      - 'scripts/vendor.json'
+      - 'scripts/audit-vendor.mjs'
+      - 'package.json'
+      - '.github/workflows/vendor-audit.yml'
   schedule:
     - cron: '17 6 * * *'
   workflow_dispatch:
@@ -15,10 +19,11 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
+          package-manager-cache: false
       - run: npm run audit:vendor
